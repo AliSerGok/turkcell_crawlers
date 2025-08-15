@@ -4,12 +4,12 @@ from datetime import datetime
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.wait import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
-
 import time
-
 from logManager import logger
 
-
+username = ""
+email = ""
+password = ""
 
 
 def login(login_data):
